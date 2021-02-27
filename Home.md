@@ -6,4 +6,4 @@ Welcome to the tg-engine wiki!
   реализации (приблизительно).
 - [[Поиск объектов|Object-discovery]] предметной области движка.
 - [Доска для проектирования](https://miro.com/app/board/o9J_kwSPgS0=/) в Miro
-- [[Разные вопросы|Вопросы-без-ответа]]
+- [Обсуждаемые вопросы](https://github.com/nergal-perm/tg-core/discussions/categories/q-a)
