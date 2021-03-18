@@ -19,7 +19,7 @@
 
 ## Шаг 0.2. Ресурсы для анализа
 
-- Правила различных настольных игр (Крестики-нолики, Быки-коровы, [Мачи коро](https://cdn.mosigra.ru/mosigra.product.other/536/228/Binder1.pdf), [Агрикола](https://hobbygames.ru/download/rules/Agricola_rules_web.pdf), [Энергосеть](https://hobbygames.ru/download/rules/Energoset_2020_Rules.pdf), [Гавр](https://tesera.ru/images/items/1240615/%D0%93%D0%B0%D0%B2%D1%80%20(%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0).pdf), [Билет на поезд](https://hobbyworld.ru/download/rules/T2RE_rules_new.pdf), [Плоский мир](https://tesera.ru/images/items/50523/8723_Ankh-Morpork_Rules_small.pdf), [Роскошь](https://desktopgames.com.ua/games/5679/rules_splendor.pdf), Менеджер фабрики, Ужас Аркхэма, Каркассон, Карточная Монополия, Шакал, Колонизаторы, Пуэрто-Рико, Талисман)
+- Правила различных настольных игр ([[Крестики-нолики]], [[Быки-коровы|Mastermind]], [Мачи коро](https://cdn.mosigra.ru/mosigra.product.other/536/228/Binder1.pdf), [Агрикола](https://hobbygames.ru/download/rules/Agricola_rules_web.pdf), [Энергосеть](https://hobbygames.ru/download/rules/Energoset_2020_Rules.pdf), [Гавр](https://tesera.ru/images/items/1240615/%D0%93%D0%B0%D0%B2%D1%80%20(%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0).pdf), [Билет на поезд](https://hobbyworld.ru/download/rules/T2RE_rules_new.pdf), [Плоский мир](https://tesera.ru/images/items/50523/8723_Ankh-Morpork_Rules_small.pdf), [Роскошь](https://desktopgames.com.ua/games/5679/rules_splendor.pdf), Менеджер фабрики, Ужас Аркхэма, Каркассон, Карточная Монополия, Шакал, Колонизаторы, Пуэрто-Рико, Талисман)
 
 ## Шаг 0.3. Ключевые области
 
