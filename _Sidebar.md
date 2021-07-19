@@ -1,4 +1,4 @@
-* [[История принятых решений|Architecture-decision-records]]
+### [[История принятых решений|Architecture-decision-records]]
 
 ### [[Объектно-поведенческий анализ|Object-Behavior-Analysis-(OBA)]]
 
