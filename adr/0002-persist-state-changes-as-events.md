@@ -1,10 +1,6 @@
 # 2. Сохранять изменения состояния системы в виде событий
 
-Date: 2021-07-27
-
-## Status
-
-Обсуждается в [#60](https://github.com/nergal-perm/tg-core/discussions/60)
+![](https://img.shields.io/static/v1?label=дата&message=2021-07-27&color=blue&style=for-the-badge) [![](https://img.shields.io/static/v1?label=статус&message=обсуждение&color=yellow&style=for-the-badge)](https://github.com/nergal-perm/tg-core/discussions/60)
 
 ## Context
 
