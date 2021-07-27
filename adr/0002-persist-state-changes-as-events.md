@@ -4,7 +4,7 @@ Date: 2021-07-27
 
 ## Status
 
-Обсуждается
+Обсуждается в [#60](https://github.com/nergal-perm/tg-core/discussions/60)
 
 ## Context
 
