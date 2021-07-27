@@ -1,10 +1,6 @@
 # 1. Документировать принятые решения
 
-Date: 2021-07-19
-
-## Status
-
-Accepted
+![](https://img.shields.io/static/v1?label=дата&message=2021-07-19&color=blue&style=for-the-badge) ![](https://img.shields.io/static/v1?label=статус&message=принято&color=success&style=for-the-badge)
 
 ## Context
 
